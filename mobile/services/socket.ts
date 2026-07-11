@@ -2,7 +2,8 @@ import { io, Socket } from "socket.io-client";
 import { useChatStore } from "../store/chatStore";
 
 // The Socket URL is now loaded from .env via Expo's EXPO_PUBLIC_ prefix
-const SOCKET_URL = process.env.EXPO_PUBLIC_SOCKET_URL || "http://192.168.31.136:5001";
+const SOCKET_URL =
+  process.env.EXPO_PUBLIC_SOCKET_URL || "https://synctalk-9xlv.onrender.com";
 
 class SocketService {
   public socket: Socket | null = null;

@@ -2,7 +2,8 @@ import axios from "axios";
 import { useAuthStore } from "../store/authStore";
 
 // The API URL is now loaded from .env via Expo's EXPO_PUBLIC_ prefix
-export const API_URL = process.env.EXPO_PUBLIC_API_URL || "http://192.168.31.136:5001/api";
+export const API_URL =
+  process.env.EXPO_PUBLIC_API_URL || "https://synctalk-9xlv.onrender.com/api";
 
 const api = axios.create({
   baseURL: API_URL,
